@@ -1,0 +1,8 @@
+bookings/__pycache__
+bookings/migrations/__pycache__
+media/properties
+properties/__pycache__
+users/__pycache__
+users/migrations/__pycache__
+rental_project/__pycache__
+db.sqlite3
